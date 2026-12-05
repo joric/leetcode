@@ -2438,3 +2438,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-02,smallest-string-with-swaps,1202,Smallest String With Swaps,Medium,66.6
 2026-12-03,sort-items-by-groups-respecting-dependencies,1203,Sort Items by Groups Respecting Dependencies,Hard,72.7
 2026-12-04,first-matching-character-from-both-ends,3884,First Matching Character From Both Ends,Easy,82.1
+2026-12-05,resulting-string-after-adjacent-removals,3561,Resulting String After Adjacent Removals,Medium,64.5
