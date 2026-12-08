@@ -2441,3 +2441,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-05,resulting-string-after-adjacent-removals,3561,Resulting String After Adjacent Removals,Medium,64.5
 2026-12-06,valid-arrangement-of-pairs,2097,Valid Arrangement of Pairs,Hard,68.8
 2026-12-07,minimum-number-of-food-buckets-to-feed-the-hamsters,2086,Minimum Number of Food Buckets to Feed the Hamsters,Medium,56.1
+2026-12-08,minimum-average-difference,2256,Minimum Average Difference,Medium,48.4
