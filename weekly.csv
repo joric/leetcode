@@ -379,3 +379,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-11-22,correct-a-binary-tree,1660,Correct a Binary Tree,Medium,74.4
 2026-11-29,find-distance-in-a-binary-tree,1740,Find Distance in a Binary Tree,Medium,74.6
 2026-12-06,construct-binary-tree-from-string,536,Construct Binary Tree from String,Medium,58.7
+2026-12-13,closest-leaf-in-a-binary-tree,742,Closest Leaf in a Binary Tree,Medium,47.6

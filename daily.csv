@@ -2446,3 +2446,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-10,replace-elements-in-an-array,2295,Replace Elements in an Array,Medium,68.8
 2026-12-11,subsequence-after-one-replacement,3983,Subsequence After One Replacement,Medium,31.0
 2026-12-12,maximum-product-of-three-elements-after-one-replacement,3732,Maximum Product of Three Elements After One Replacement,Medium,62.0
+2026-12-13,replace-all-digits-with-characters,1844,Replace All Digits with Characters,Easy,85.9
