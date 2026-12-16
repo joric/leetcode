@@ -2449,3 +2449,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-13,replace-all-digits-with-characters,1844,Replace All Digits with Characters,Easy,85.9
 2026-12-14,count-fertile-pyramids-in-a-land,2088,Count Fertile Pyramids in a Land,Hard,79.4
 2026-12-15,find-all-groups-of-farmland,1992,Find All Groups of Farmland,Medium,78.6
+2026-12-16,longest-non-decreasing-subarray-after-replacing-at-most-one-element,3738,Longest Non-Decreasing Subarray After Replacing at Most One Element,Medium,37.2
