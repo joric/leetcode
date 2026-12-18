@@ -2451,3 +2451,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-15,find-all-groups-of-farmland,1992,Find All Groups of Farmland,Medium,78.6
 2026-12-16,longest-non-decreasing-subarray-after-replacing-at-most-one-element,3738,Longest Non-Decreasing Subarray After Replacing at Most One Element,Medium,37.2
 2026-12-17,longest-arithmetic-sequence-after-changing-at-most-one-element,3872,Longest Arithmetic Sequence After Changing At Most One Element,Medium,31.8
+2026-12-18,minimum-cost-to-divide-array-into-subarrays,3500,Minimum Cost to Divide Array Into Subarrays,Hard,46.2
