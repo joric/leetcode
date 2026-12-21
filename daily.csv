@@ -2454,3 +2454,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-18,minimum-cost-to-divide-array-into-subarrays,3500,Minimum Cost to Divide Array Into Subarrays,Hard,46.2
 2026-12-19,check-if-string-is-a-prefix-of-array,1961,Check If String Is a Prefix of Array,Easy,55.2
 2026-12-20,sum-of-subarray-ranges,2104,Sum of Subarray Ranges,Medium,62.9
+2026-12-21,check-if-an-original-string-exists-given-two-encoded-strings,2060,Check if an Original String Exists Given Two Encoded Strings,Hard,51.4
