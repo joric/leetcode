@@ -2462,3 +2462,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-26,toggle-light-bulbs,3842,Toggle Light Bulbs,Easy,74.2
 2026-12-27,traffic-signal-color,3894,Traffic Signal Color,Easy,85.0
 2026-12-28,minimum-lights-to-illuminate-a-road,3964,Minimum Lights to Illuminate a Road,Medium,43.9
+2026-12-29,maximum-profit-from-valid-topological-order-in-dag,3530,Maximum Profit from Valid Topological Order in DAG,Hard,50.3
