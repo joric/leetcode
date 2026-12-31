@@ -2464,3 +2464,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-28,minimum-lights-to-illuminate-a-road,3964,Minimum Lights to Illuminate a Road,Medium,43.9
 2026-12-29,maximum-profit-from-valid-topological-order-in-dag,3530,Maximum Profit from Valid Topological Order in DAG,Hard,50.3
 2026-12-30,kth-distinct-string-in-an-array,2053,Kth Distinct String in an Array,Easy,82.8
+2026-12-31,find-center-of-star-graph,1791,Find Center of Star Graph,Easy,86.9
