@@ -382,3 +382,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-13,closest-leaf-in-a-binary-tree,742,Closest Leaf in a Binary Tree,Medium,47.6
 2026-12-20,split-bst,776,Split BST,Medium,82.1
 2026-12-27,minimum-cost-to-buy-apples,2473,Minimum Cost to Buy Apples,Medium,67.8
+2027-01-01,linked-list-frequency,3063,Linked List Frequency,Easy,85.6
