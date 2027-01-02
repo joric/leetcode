@@ -2466,3 +2466,4 @@ date,titleSlug,questionFrontendId,title,difficulty,acRate
 2026-12-30,kth-distinct-string-in-an-array,2053,Kth Distinct String in an Array,Easy,82.8
 2026-12-31,find-center-of-star-graph,1791,Find Center of Star Graph,Easy,86.9
 2027-01-01,first-bad-version,278,First Bad Version,Easy,48.2
+2027-01-02,second-largest-digit-in-a-string,1796,Second Largest Digit in a String,Easy,58.2
